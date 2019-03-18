@@ -12,7 +12,7 @@
 
 * [UX设计](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 * [技术选型](http://stackoverflow.com/search?q=kingfisher)
-* [方案设计](https://github.com/onevcat/Kingfisher/issues/new)
+* [方案设计]()
 
 ## 开发文档
 
