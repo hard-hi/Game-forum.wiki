@@ -1,1 +1,1 @@
-wait for you
+Welcome to the wiki for the game forum. You can comprehend our project by the lists.
